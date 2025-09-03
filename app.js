@@ -10,11 +10,12 @@ function limpiarBox(){
 function agregarAmigo() { 
     let nombre = document.getElementById('amigo').value;
     if (nombre !== "") {
-    amigos.push(nombre);    
-    limpiarBox();
-    console.log(amigos);
+        amigos.push(nombre);    
+        limpiarBox();
+        document.getElementById('amigo').focus(); // vuelve el cursor al input
+        console.log(amigos);
     } else {
-    alert("El nombre no puede estar vacío");
+        alert("El nombre no puede estar vacío");
     }
 }
 
