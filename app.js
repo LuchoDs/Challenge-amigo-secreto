@@ -13,10 +13,28 @@ function agregarAmigo() {
     amigos.push(nombre);    
     limpiarBox();
     console.log(amigos);
-} else {
+    } else {
     alert("El nombre no puede estar vacío");
-}
+    }
 }
 
 
-function sortearAmigo() {}
+function sortearAmigo() {
+    let numeroMaximo = amigos.length;
+
+    if (numeroMaximo === 0) {
+        alert("No hay amigos en la lista");
+        return;
+    }
+
+    let numeroGenerado = Math.floor(Math.random()*numeroMaximo);
+    let ganador = amigos[numeroGenerado];
+
+    let resultado = document.getElementById('resultado');
+    resultado.innerHTML = `<li>El amigo secreto es: ${ganador}</li>`;
+}
+
+
+
+
+
